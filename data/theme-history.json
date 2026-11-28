@@ -1,36 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-27T23:58:16.254Z",
+  "updatedAt": "2026-11-28T22:27:13.309Z",
   "days": {
-    "2026-10-14": {
-      "title": "Liberation Day",
-      "motif": "laurelTorch",
-      "gradient": [
-        "#1b1915",
-        "#5f3b2f",
-        "#121412"
-      ],
-      "accent": "#caac54",
-      "secondary": "#c75242",
-      "holidayFamily": "remembrance",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "civic",
-        "remembrance",
-        "light",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "YE",
-        "countryName": "Yemen",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-15": {
       "title": "Mother's Day",
       "motif": "petals",
@@ -1552,6 +1523,37 @@
         "typeLabels": [
           "文化日"
         ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-06": {
+      "title": "Constitution Day",
+      "motif": "cityParade",
+      "gradient": [
+        "#201a1b",
+        "#66402e",
+        "#161516"
+      ],
+      "accent": "#c5ac56",
+      "secondary": "#da5757",
+      "holidayFamily": "constitution-day",
+      "popularityTier": "common",
+      "scopeTier": "national",
+      "tags": [
+        "civic",
+        "celebration",
+        "procession",
+        "sun"
+      ],
+      "source": {
+        "provider": "OpenHolidays",
+        "countryCode": "ES",
+        "countryName": "Spain",
+        "typeLabels": [
+          "公众节日",
+          "全国性"
+        ],
+        "nationwide": true,
         "subdivisions": []
       }
     }
