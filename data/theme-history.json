@@ -1,35 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-28T22:27:13.309Z",
+  "updatedAt": "2026-11-29T22:34:41.742Z",
   "days": {
-    "2026-10-15": {
-      "title": "Mother's Day",
-      "motif": "petals",
-      "gradient": [
-        "#29172a",
-        "#6d354b",
-        "#131318"
-      ],
-      "accent": "#d8728d",
-      "secondary": "#c9a969",
-      "holidayFamily": "remembrance",
-      "popularityTier": "common",
-      "scopeTier": "national",
-      "tags": [
-        "botanical",
-        "memorial",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "MW",
-        "countryName": "Malawi",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-16": {
       "title": "World Food Day",
       "motif": "grain",
@@ -1555,6 +1527,38 @@
         ],
         "nationwide": true,
         "subdivisions": []
+      }
+    },
+    "2026-12-07": {
+      "title": "St. Ambrose",
+      "motif": "petals",
+      "gradient": [
+        "#122827",
+        "#4d3a3b",
+        "#111716"
+      ],
+      "accent": "#68b273",
+      "secondary": "#d45756",
+      "holidayFamily": "municipal-local",
+      "popularityTier": "niche",
+      "scopeTier": "national",
+      "tags": [
+        "botanical",
+        "memorial",
+        "civic"
+      ],
+      "source": {
+        "provider": "OpenHolidays",
+        "countryCode": "IT",
+        "countryName": "Italy",
+        "typeLabels": [
+          "公众节日",
+          "地方性"
+        ],
+        "nationwide": false,
+        "subdivisions": [
+          "LO-MI"
+        ]
       }
     }
   }
