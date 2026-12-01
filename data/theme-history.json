@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-29T22:34:41.742Z",
+  "updatedAt": "2026-12-01T06:36:19.376Z",
   "days": {
-    "2026-10-16": {
-      "title": "World Food Day",
-      "motif": "grain",
-      "gradient": [
-        "#241915",
-        "#664429",
-        "#111618"
-      ],
-      "accent": "#c89257",
-      "secondary": "#90a76b",
-      "holidayFamily": "culture-observance",
-      "popularityTier": "observance",
-      "scopeTier": "international",
-      "tags": [
-        "botanical",
-        "harvest",
-        "celebration",
-        "culture",
-        "international"
-      ],
-      "source": {
-        "provider": "Curated Cultural Observances",
-        "countryCode": "INTL",
-        "countryName": "International",
-        "typeLabels": [
-          "文化日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-17": {
       "title": "Dessalines Day",
       "motif": "wovenPattern",
@@ -1559,6 +1529,37 @@
         "subdivisions": [
           "LO-MI"
         ]
+      }
+    },
+    "2026-12-08": {
+      "title": "Mother's Day",
+      "motif": "aurora",
+      "gradient": [
+        "#221827",
+        "#673649",
+        "#131419"
+      ],
+      "accent": "#d2738b",
+      "secondary": "#c8aa6a",
+      "holidayFamily": "remembrance",
+      "popularityTier": "common",
+      "scopeTier": "national",
+      "tags": [
+        "botanical",
+        "memorial",
+        "celebration",
+        "sky",
+        "mountain",
+        "light"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "PA",
+        "countryName": "Panama",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
       }
     }
   }
