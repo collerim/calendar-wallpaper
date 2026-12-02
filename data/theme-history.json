@@ -1,35 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-01T06:36:19.376Z",
+  "updatedAt": "2026-12-02T13:42:48.899Z",
   "days": {
-    "2026-10-17": {
-      "title": "Dessalines Day",
-      "motif": "wovenPattern",
-      "gradient": [
-        "#191d22",
-        "#544833",
-        "#121518"
-      ],
-      "accent": "#c6ad55",
-      "secondary": "#70b1db",
-      "holidayFamily": "national-civic-day",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "culture",
-        "civic",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "HT",
-        "countryName": "Haiti",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-18": {
       "title": "十月烛台",
       "motif": "ancestralTable",
@@ -1556,6 +1528,34 @@
         "provider": "Nager.Date",
         "countryCode": "PA",
         "countryName": "Panama",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-09": {
+      "title": "Independence Day",
+      "motif": "cityParade",
+      "gradient": [
+        "#112235",
+        "#493241",
+        "#111519"
+      ],
+      "accent": "#6ea4d7",
+      "secondary": "#d65660",
+      "holidayFamily": "independence-day",
+      "popularityTier": "common",
+      "scopeTier": "national",
+      "tags": [
+        "civic",
+        "celebration",
+        "procession"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "TZ",
+        "countryName": "Tanzania",
         "typeLabels": [
           "公众节日"
         ],
