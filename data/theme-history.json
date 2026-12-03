@@ -1,60 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-02T13:42:48.899Z",
+  "updatedAt": "2026-12-03T17:57:02.748Z",
   "days": {
-    "2026-10-18": {
-      "title": "十月烛台",
-      "motif": "ancestralTable",
-      "gradient": [
-        "#151f34",
-        "#364a64",
-        "#18151a"
-      ],
-      "accent": "#7da4cb",
-      "secondary": "#b39a66",
-      "holidayFamily": "seasonal-fallback",
-      "popularityTier": "niche",
-      "scopeTier": "unknown",
-      "tags": [
-        "remembrance",
-        "religious",
-        "light",
-        "sky",
-        "memorial",
-        "seasonal",
-        "autumn",
-        "month-mood"
-      ],
-      "source": null
-    },
-    "2026-10-19": {
-      "title": "Constitution Day",
-      "motif": "cityParade",
-      "gradient": [
-        "#101f32",
-        "#493040",
-        "#141316"
-      ],
-      "accent": "#6ea1d5",
-      "secondary": "#d9545c",
-      "holidayFamily": "constitution-day",
-      "popularityTier": "common",
-      "scopeTier": "national",
-      "tags": [
-        "civic",
-        "celebration",
-        "procession"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "NU",
-        "countryName": "Niue",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-20": {
       "title": "Revolution Day",
       "motif": "wovenPattern",
@@ -1558,6 +1505,65 @@
         "countryName": "Tanzania",
         "typeLabels": [
           "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-10": {
+      "title": "Human Rights Day",
+      "motif": "doveGarland",
+      "gradient": [
+        "#151824",
+        "#3f4856",
+        "#101518"
+      ],
+      "accent": "#e0dac2",
+      "secondary": "#c7b46b",
+      "holidayFamily": "rights-observance",
+      "popularityTier": "niche",
+      "scopeTier": "national",
+      "tags": [
+        "remembrance",
+        "light",
+        "civic",
+        "celebration"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "NA",
+        "countryName": "Namibia",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-11": {
+      "title": "International Mountain Day",
+      "motif": "mountainFlags",
+      "gradient": [
+        "#191a26",
+        "#57292a",
+        "#111618"
+      ],
+      "accent": "#d45455",
+      "secondary": "#dee2e5",
+      "holidayFamily": "culture-observance",
+      "popularityTier": "observance",
+      "scopeTier": "international",
+      "tags": [
+        "mountain",
+        "civic",
+        "celebration",
+        "culture",
+        "international"
+      ],
+      "source": {
+        "provider": "Curated Cultural Observances",
+        "countryCode": "INTL",
+        "countryName": "International",
+        "typeLabels": [
+          "文化日"
         ],
         "subdivisions": []
       }
