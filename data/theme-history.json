@@ -1,35 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-03T17:57:02.748Z",
+  "updatedAt": "2026-12-04T23:02:35.863Z",
   "days": {
-    "2026-10-20": {
-      "title": "Revolution Day",
-      "motif": "wovenPattern",
-      "gradient": [
-        "#1b1a21",
-        "#564533",
-        "#141416"
-      ],
-      "accent": "#c8ab54",
-      "secondary": "#73afd9",
-      "holidayFamily": "revolution-day",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "culture",
-        "civic",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "GT",
-        "countryName": "Guatemala",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-21": {
       "title": "Ndadaye Day",
       "motif": "paperCut",
@@ -1564,6 +1536,34 @@
         "countryName": "International",
         "typeLabels": [
           "文化日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-12": {
+      "title": "Jamhuri Day",
+      "motif": "wovenPattern",
+      "gradient": [
+        "#1d1a28",
+        "#584538",
+        "#141614"
+      ],
+      "accent": "#caab5a",
+      "secondary": "#73b2d6",
+      "holidayFamily": "national-civic-day",
+      "popularityTier": "niche",
+      "scopeTier": "national",
+      "tags": [
+        "culture",
+        "civic",
+        "celebration"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "KE",
+        "countryName": "Kenya",
+        "typeLabels": [
+          "公众节日"
         ],
         "subdivisions": []
       }

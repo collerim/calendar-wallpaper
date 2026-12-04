@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-03T17:57:02.748Z",
-  "baseDate": "2026-12-04",
-  "ensuredThrough": "2026-12-11",
+  "generatedAt": "2026-12-04T23:02:35.864Z",
+  "baseDate": "2026-12-05",
+  "ensuredThrough": "2026-12-12",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-04",
-      "output": "output/2026/2026.12/2026.12.04.png",
-      "selectedTheme": "Gospel Day",
-      "selectedMotif": "maritimeFlags",
-      "selectedScoreBreakdown": {
-        "basePriority": 65,
-        "popularity": 14,
-        "jitter": 4.608,
-        "motifPenalty": 14,
-        "culturalPenalty": 41,
-        "holidayFamilyPenalty": 14,
-        "colorPenalty": 20,
-        "finalScore": -5.392
-      },
-      "discardedCount": 3
-    },
-    {
       "date": "2026-12-05",
       "output": "output/2026/2026.12/2026.12.05.png",
       "selectedTheme": "International Volunteer Day",
@@ -271,6 +254,23 @@
         "finalScore": 2.104
       },
       "discardedCount": 2
+    },
+    {
+      "date": "2026-12-12",
+      "output": "output/2026/2026.12/2026.12.12.png",
+      "selectedTheme": "Jamhuri Day",
+      "selectedMotif": "wovenPattern",
+      "selectedScoreBreakdown": {
+        "basePriority": 65,
+        "popularity": 14,
+        "jitter": 2.308,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -2.692
+      },
+      "discardedCount": 0
     }
   ],
   "skipped": []
