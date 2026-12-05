@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T23:02:35.864Z",
-  "baseDate": "2026-12-05",
-  "ensuredThrough": "2026-12-12",
+  "generatedAt": "2026-12-05T22:40:52.486Z",
+  "baseDate": "2026-12-06",
+  "ensuredThrough": "2026-12-13",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-05",
-      "output": "output/2026/2026.12/2026.12.05.png",
-      "selectedTheme": "International Volunteer Day",
-      "selectedMotif": "lanterns",
-      "selectedScoreBreakdown": {
-        "basePriority": 68,
-        "popularity": 14,
-        "jitter": 5.562,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": 3.562
-      },
-      "discardedCount": 2
-    },
-    {
       "date": "2026-12-06",
       "output": "output/2026/2026.12/2026.12.06.png",
       "selectedTheme": "Constitution Day",
@@ -271,6 +254,23 @@
         "finalScore": -2.692
       },
       "discardedCount": 0
+    },
+    {
+      "date": "2026-12-13",
+      "output": "output/2026/2026.12/2026.12.13.png",
+      "selectedTheme": "National day",
+      "selectedMotif": "stainedGlass",
+      "selectedScoreBreakdown": {
+        "basePriority": 73,
+        "popularity": 26,
+        "jitter": 1.86,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 16.86
+      },
+      "discardedCount": 3
     }
   ],
   "skipped": []

@@ -1,35 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-04T23:02:35.863Z",
+  "updatedAt": "2026-12-05T22:40:52.485Z",
   "days": {
-    "2026-10-21": {
-      "title": "Ndadaye Day",
-      "motif": "paperCut",
-      "gradient": [
-        "#171c26",
-        "#544737",
-        "#111517"
-      ],
-      "accent": "#c5ac59",
-      "secondary": "#70b2da",
-      "holidayFamily": "national-civic-day",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "culture",
-        "civic",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "BI",
-        "countryName": "Burundi",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-22": {
       "title": "Municipal holiday",
       "motif": "lotusMandala",
@@ -1562,6 +1534,37 @@
         "provider": "Nager.Date",
         "countryCode": "KE",
         "countryName": "Kenya",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-13": {
+      "title": "National day",
+      "motif": "stainedGlass",
+      "gradient": [
+        "#111d37",
+        "#4c3547",
+        "#151417"
+      ],
+      "accent": "#92b9ed",
+      "secondary": "#db728b",
+      "holidayFamily": "national-day",
+      "popularityTier": "common",
+      "scopeTier": "national",
+      "tags": [
+        "religious",
+        "heritage",
+        "light",
+        "civic",
+        "winter",
+        "celebration"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "LC",
+        "countryName": "Saint Lucia",
         "typeLabels": [
           "公众节日"
         ],
