@@ -1,42 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T22:40:52.485Z",
+  "updatedAt": "2026-12-06T22:43:08.093Z",
   "days": {
-    "2026-10-22": {
-      "title": "Municipal holiday",
-      "motif": "lotusMandala",
-      "gradient": [
-        "#17182b",
-        "#52405d",
-        "#121418"
-      ],
-      "accent": "#c3a9d8",
-      "secondary": "#7ebcae",
-      "holidayFamily": "municipal-local",
-      "popularityTier": "local",
-      "scopeTier": "local",
-      "tags": [
-        "religious",
-        "botanical",
-        "culture",
-        "heritage",
-        "celebration",
-        "maritime"
-      ],
-      "source": {
-        "provider": "OpenHolidays",
-        "countryCode": "PT",
-        "countryName": "Portugal",
-        "typeLabels": [
-          "可选假日",
-          "地方性"
-        ],
-        "nationwide": false,
-        "subdivisions": [
-          "SE-GR"
-        ]
-      }
-    },
     "2026-10-23": {
       "title": "National Day",
       "motif": "cityParade",
@@ -1570,6 +1535,29 @@
         ],
         "subdivisions": []
       }
+    },
+    "2026-12-14": {
+      "title": "十二月星台",
+      "motif": "cosmicObservatory",
+      "gradient": [
+        "#121f30",
+        "#2e3d5f",
+        "#181416"
+      ],
+      "accent": "#85a3d2",
+      "secondary": "#c2a865",
+      "holidayFamily": "seasonal-fallback",
+      "popularityTier": "niche",
+      "scopeTier": "unknown",
+      "tags": [
+        "science",
+        "sky",
+        "light",
+        "winter",
+        "seasonal",
+        "month-mood"
+      ],
+      "source": null
     }
   }
 }

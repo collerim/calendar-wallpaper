@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-05T22:40:52.486Z",
-  "baseDate": "2026-12-06",
-  "ensuredThrough": "2026-12-13",
+  "generatedAt": "2026-12-06T22:43:08.095Z",
+  "baseDate": "2026-12-07",
+  "ensuredThrough": "2026-12-14",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-06",
-      "output": "output/2026/2026.12/2026.12.06.png",
-      "selectedTheme": "Constitution Day",
-      "selectedMotif": "cityParade",
-      "selectedScoreBreakdown": {
-        "basePriority": 76,
-        "popularity": 30,
-        "jitter": 3.194,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": 25.194
-      },
-      "discardedCount": 4
-    },
-    {
       "date": "2026-12-07",
       "output": "output/2026/2026.12/2026.12.07.png",
       "selectedTheme": "St. Ambrose",
@@ -271,6 +254,23 @@
         "finalScore": 16.86
       },
       "discardedCount": 3
+    },
+    {
+      "date": "2026-12-14",
+      "output": "output/2026/2026.12/2026.12.14.png",
+      "selectedTheme": "十二月星台",
+      "selectedMotif": "cosmicObservatory",
+      "selectedScoreBreakdown": {
+        "basePriority": 29,
+        "popularity": 0,
+        "jitter": 5.436,
+        "motifPenalty": 0,
+        "culturalPenalty": 0,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -7.564
+      },
+      "discardedCount": 11
     }
   ],
   "skipped": []
