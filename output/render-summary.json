@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-06T22:43:08.095Z",
-  "baseDate": "2026-12-07",
-  "ensuredThrough": "2026-12-14",
+  "generatedAt": "2026-12-08T04:54:54.701Z",
+  "baseDate": "2026-12-08",
+  "ensuredThrough": "2026-12-15",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-07",
-      "output": "output/2026/2026.12/2026.12.07.png",
-      "selectedTheme": "St. Ambrose",
-      "selectedMotif": "petals",
-      "selectedScoreBreakdown": {
-        "basePriority": 62,
-        "popularity": 8,
-        "jitter": 2.446,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 8,
-        "colorPenalty": 42,
-        "finalScore": -19.554
-      },
-      "discardedCount": 1
-    },
-    {
       "date": "2026-12-08",
       "output": "output/2026/2026.12/2026.12.08.png",
       "selectedTheme": "Mother's Day",
@@ -269,6 +252,23 @@
         "holidayFamilyPenalty": 0,
         "colorPenalty": 42,
         "finalScore": -7.564
+      },
+      "discardedCount": 11
+    },
+    {
+      "date": "2026-12-15",
+      "output": "output/2026/2026.12/2026.12.15.png",
+      "selectedTheme": "十二月夜潮",
+      "selectedMotif": "moonOrbit",
+      "selectedScoreBreakdown": {
+        "basePriority": 29.75,
+        "popularity": 0,
+        "jitter": 5.262,
+        "motifPenalty": 0,
+        "culturalPenalty": 0,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -6.988
       },
       "discardedCount": 11
     }

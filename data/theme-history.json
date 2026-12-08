@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-06T22:43:08.093Z",
+  "updatedAt": "2026-12-08T04:54:54.700Z",
   "days": {
-    "2026-10-23": {
-      "title": "National Day",
-      "motif": "cityParade",
-      "gradient": [
-        "#132232",
-        "#4a323f",
-        "#13151b"
-      ],
-      "accent": "#70a4d4",
-      "secondary": "#d85763",
-      "holidayFamily": "national-day",
-      "popularityTier": "common",
-      "scopeTier": "national",
-      "tags": [
-        "civic",
-        "celebration",
-        "procession"
-      ],
-      "source": {
-        "provider": "OpenHolidays",
-        "countryCode": "HU",
-        "countryName": "Hungary",
-        "typeLabels": [
-          "公众节日",
-          "全国性"
-        ],
-        "nationwide": true,
-        "subdivisions": []
-      }
-    },
     "2026-10-24": {
       "title": "United Nations Day",
       "motif": "tricolor",
@@ -1555,6 +1525,28 @@
         "light",
         "winter",
         "seasonal",
+        "month-mood"
+      ],
+      "source": null
+    },
+    "2026-12-15": {
+      "title": "十二月夜潮",
+      "motif": "moonOrbit",
+      "gradient": [
+        "#1a1c26",
+        "#343b56",
+        "#101618"
+      ],
+      "accent": "#8ca0c9",
+      "secondary": "#b8aa68",
+      "holidayFamily": "seasonal-fallback",
+      "popularityTier": "niche",
+      "scopeTier": "unknown",
+      "tags": [
+        "sky",
+        "light",
+        "seasonal",
+        "winter",
         "month-mood"
       ],
       "source": null
