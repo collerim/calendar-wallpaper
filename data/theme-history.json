@@ -1,36 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-08T04:54:54.700Z",
+  "updatedAt": "2026-12-09T01:44:36.298Z",
   "days": {
-    "2026-10-24": {
-      "title": "United Nations Day",
-      "motif": "tricolor",
-      "gradient": [
-        "#132039",
-        "#2d4261",
-        "#131317"
-      ],
-      "accent": "#70a2da",
-      "secondary": "#e2e0e3",
-      "holidayFamily": "culture-observance",
-      "popularityTier": "niche",
-      "scopeTier": "international",
-      "tags": [
-        "civic",
-        "celebration",
-        "culture",
-        "international"
-      ],
-      "source": {
-        "provider": "Curated Cultural Observances",
-        "countryCode": "INTL",
-        "countryName": "International",
-        "typeLabels": [
-          "文化日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-25": {
       "title": "Thanksgiving Day",
       "motif": "harvestSheaves",
@@ -1550,6 +1521,34 @@
         "month-mood"
       ],
       "source": null
+    },
+    "2026-12-16": {
+      "title": "Independence Day",
+      "motif": "cityParade",
+      "gradient": [
+        "#191f33",
+        "#503041",
+        "#11161a"
+      ],
+      "accent": "#75a1d5",
+      "secondary": "#d65862",
+      "holidayFamily": "independence-day",
+      "popularityTier": "common",
+      "scopeTier": "national",
+      "tags": [
+        "civic",
+        "celebration",
+        "procession"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "KZ",
+        "countryName": "Kazakhstan",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
     }
   }
 }

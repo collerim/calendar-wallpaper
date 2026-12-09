@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-08T04:54:54.701Z",
-  "baseDate": "2026-12-08",
-  "ensuredThrough": "2026-12-15",
+  "generatedAt": "2026-12-09T01:44:36.299Z",
+  "baseDate": "2026-12-09",
+  "ensuredThrough": "2026-12-16",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-08",
-      "output": "output/2026/2026.12/2026.12.08.png",
-      "selectedTheme": "Mother's Day",
-      "selectedMotif": "aurora",
-      "selectedScoreBreakdown": {
-        "basePriority": 61,
-        "popularity": 26,
-        "jitter": 5.01,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": 8.01
-      },
-      "discardedCount": 7
-    },
-    {
       "date": "2026-12-09",
       "output": "output/2026/2026.12/2026.12.09.png",
       "selectedTheme": "Independence Day",
@@ -271,6 +254,23 @@
         "finalScore": -6.988
       },
       "discardedCount": 11
+    },
+    {
+      "date": "2026-12-16",
+      "output": "output/2026/2026.12/2026.12.16.png",
+      "selectedTheme": "Independence Day",
+      "selectedMotif": "cityParade",
+      "selectedScoreBreakdown": {
+        "basePriority": 69,
+        "popularity": 26,
+        "jitter": 2.996,
+        "motifPenalty": 5,
+        "culturalPenalty": 19,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 31.996
+      },
+      "discardedCount": 3
     }
   ],
   "skipped": []
