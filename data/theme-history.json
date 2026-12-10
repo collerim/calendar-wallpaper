@@ -1,36 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-09T01:44:36.298Z",
+  "updatedAt": "2026-12-10T06:09:34.181Z",
   "days": {
-    "2026-10-25": {
-      "title": "Thanksgiving Day",
-      "motif": "harvestSheaves",
-      "gradient": [
-        "#241b16",
-        "#67462a",
-        "#151416"
-      ],
-      "accent": "#c89458",
-      "secondary": "#95a468",
-      "holidayFamily": "environmental-observance",
-      "popularityTier": "major",
-      "scopeTier": "national",
-      "tags": [
-        "botanical",
-        "harvest",
-        "seasonal",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "GD",
-        "countryName": "Grenada",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-26": {
       "title": "Labour Day",
       "motif": "paperCut",
@@ -1547,6 +1518,35 @@
         "typeLabels": [
           "公众节日"
         ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-17": {
+      "title": "Bhutan National Day",
+      "motif": "mountainFlags",
+      "gradient": [
+        "#202136",
+        "#643e28",
+        "#161418"
+      ],
+      "accent": "#e1a84c",
+      "secondary": "#6b97c2",
+      "holidayFamily": "national-day",
+      "popularityTier": "common",
+      "scopeTier": "national",
+      "tags": [
+        "mountain",
+        "civic",
+        "celebration"
+      ],
+      "source": {
+        "provider": "Fixed Holidays",
+        "countryCode": "BT",
+        "countryName": "Bhutan",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "nationwide": true,
         "subdivisions": []
       }
     }
