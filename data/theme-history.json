@@ -1,36 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-10T06:09:34.181Z",
+  "updatedAt": "2026-12-11T08:04:59.901Z",
   "days": {
-    "2026-10-26": {
-      "title": "Labour Day",
-      "motif": "paperCut",
-      "gradient": [
-        "#141f30",
-        "#2f4662",
-        "#11161b"
-      ],
-      "accent": "#71a1d3",
-      "secondary": "#d75763",
-      "holidayFamily": "labour-day",
-      "popularityTier": "common",
-      "scopeTier": "national",
-      "tags": [
-        "civic",
-        "celebration",
-        "culture",
-        "sky"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "NZ",
-        "countryName": "New Zealand",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-27": {
       "title": "Independence Day",
       "motif": "stainedGlass",
@@ -1547,6 +1518,34 @@
           "公众节日"
         ],
         "nationwide": true,
+        "subdivisions": []
+      }
+    },
+    "2026-12-18": {
+      "title": "Nigerien Republic Day",
+      "motif": "cityParade",
+      "gradient": [
+        "#172132",
+        "#4e313f",
+        "#161419"
+      ],
+      "accent": "#74a3d4",
+      "secondary": "#dc5660",
+      "holidayFamily": "republic-day",
+      "popularityTier": "common",
+      "scopeTier": "national",
+      "tags": [
+        "civic",
+        "celebration",
+        "procession"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "NE",
+        "countryName": "Niger",
+        "typeLabels": [
+          "公众节日"
+        ],
         "subdivisions": []
       }
     }

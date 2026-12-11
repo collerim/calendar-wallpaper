@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-10T06:09:34.182Z",
-  "baseDate": "2026-12-10",
-  "ensuredThrough": "2026-12-17",
+  "generatedAt": "2026-12-11T08:04:59.902Z",
+  "baseDate": "2026-12-11",
+  "ensuredThrough": "2026-12-18",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-10",
-      "output": "output/2026/2026.12/2026.12.10.png",
-      "selectedTheme": "Human Rights Day",
-      "selectedMotif": "doveGarland",
-      "selectedScoreBreakdown": {
-        "basePriority": 65,
-        "popularity": 14,
-        "jitter": 4.208,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": -0.792
-      },
-      "discardedCount": 3
-    },
-    {
       "date": "2026-12-11",
       "output": "output/2026/2026.12/2026.12.11.png",
       "selectedTheme": "International Mountain Day",
@@ -271,6 +254,23 @@
         "finalScore": 28.01
       },
       "discardedCount": 2
+    },
+    {
+      "date": "2026-12-18",
+      "output": "output/2026/2026.12/2026.12.18.png",
+      "selectedTheme": "Nigerien Republic Day",
+      "selectedMotif": "cityParade",
+      "selectedScoreBreakdown": {
+        "basePriority": 73,
+        "popularity": 26,
+        "jitter": 2.885,
+        "motifPenalty": 28,
+        "culturalPenalty": 35,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -3.115
+      },
+      "discardedCount": 1
     }
   ],
   "skipped": []
