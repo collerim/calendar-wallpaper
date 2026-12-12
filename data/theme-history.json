@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T08:04:59.901Z",
+  "updatedAt": "2026-12-12T08:06:46.368Z",
   "days": {
-    "2026-10-27": {
-      "title": "Independence Day",
-      "motif": "stainedGlass",
-      "gradient": [
-        "#191c35",
-        "#533445",
-        "#111419"
-      ],
-      "accent": "#98b8ec",
-      "secondary": "#d6738e",
-      "holidayFamily": "independence-day",
-      "popularityTier": "common",
-      "scopeTier": "national",
-      "tags": [
-        "religious",
-        "heritage",
-        "light",
-        "civic",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "VC",
-        "countryName": "Saint Vincent and the Grenadines",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-28": {
       "title": "Independent Czechoslovak State Day",
       "motif": "lanterns",
@@ -1548,6 +1518,29 @@
         ],
         "subdivisions": []
       }
+    },
+    "2026-12-19": {
+      "title": "十二月杯影",
+      "motif": "teaSteam",
+      "gradient": [
+        "#1a2126",
+        "#333f56",
+        "#151814"
+      ],
+      "accent": "#8ba4c9",
+      "secondary": "#beac63",
+      "holidayFamily": "seasonal-fallback",
+      "popularityTier": "niche",
+      "scopeTier": "unknown",
+      "tags": [
+        "culture",
+        "light",
+        "winter",
+        "sky",
+        "seasonal",
+        "month-mood"
+      ],
+      "source": null
     }
   }
 }

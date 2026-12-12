@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-11T08:04:59.902Z",
-  "baseDate": "2026-12-11",
-  "ensuredThrough": "2026-12-18",
+  "generatedAt": "2026-12-12T08:06:46.369Z",
+  "baseDate": "2026-12-12",
+  "ensuredThrough": "2026-12-19",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-11",
-      "output": "output/2026/2026.12/2026.12.11.png",
-      "selectedTheme": "International Mountain Day",
-      "selectedMotif": "mountainFlags",
-      "selectedScoreBreakdown": {
-        "basePriority": 68,
-        "popularity": 14,
-        "jitter": 4.104,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": 2.104
-      },
-      "discardedCount": 2
-    },
-    {
       "date": "2026-12-12",
       "output": "output/2026/2026.12/2026.12.12.png",
       "selectedTheme": "Jamhuri Day",
@@ -271,6 +254,23 @@
         "finalScore": -3.115
       },
       "discardedCount": 1
+    },
+    {
+      "date": "2026-12-19",
+      "output": "output/2026/2026.12/2026.12.19.png",
+      "selectedTheme": "十二月杯影",
+      "selectedMotif": "teaSteam",
+      "selectedScoreBreakdown": {
+        "basePriority": 29.75,
+        "popularity": 0,
+        "jitter": 5.158,
+        "motifPenalty": 0,
+        "culturalPenalty": 0,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -7.092
+      },
+      "discardedCount": 11
     }
   ],
   "skipped": []
