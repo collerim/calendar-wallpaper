@@ -1,36 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-12T08:06:46.368Z",
+  "updatedAt": "2026-12-13T06:19:36.395Z",
   "days": {
-    "2026-10-28": {
-      "title": "Independent Czechoslovak State Day",
-      "motif": "lanterns",
-      "gradient": [
-        "#2b0d10",
-        "#812d2b",
-        "#170c0c"
-      ],
-      "accent": "#e6b95a",
-      "secondary": "#dc3a35",
-      "holidayFamily": "national-civic-day",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "civic",
-        "celebration",
-        "culture",
-        "light"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "CZ",
-        "countryName": "Czechia",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-29": {
       "title": "Republic Day",
       "motif": "cityParade",
@@ -1541,6 +1512,38 @@
         "month-mood"
       ],
       "source": null
+    },
+    "2026-12-20": {
+      "title": "Abolition of slavery",
+      "motif": "wovenPattern",
+      "gradient": [
+        "#121f41",
+        "#363153",
+        "#492936"
+      ],
+      "accent": "#639bee",
+      "secondary": "#d65862",
+      "holidayFamily": "municipal-local",
+      "popularityTier": "niche",
+      "scopeTier": "national",
+      "tags": [
+        "culture",
+        "civic",
+        "celebration"
+      ],
+      "source": {
+        "provider": "OpenHolidays",
+        "countryCode": "FR",
+        "countryName": "France",
+        "typeLabels": [
+          "公众节日",
+          "地方性"
+        ],
+        "nationwide": false,
+        "subdivisions": [
+          "RU"
+        ]
+      }
     }
   }
 }
