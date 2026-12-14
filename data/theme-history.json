@@ -1,35 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-13T06:19:36.395Z",
+  "updatedAt": "2026-12-14T06:11:58.700Z",
   "days": {
-    "2026-10-29": {
-      "title": "Republic Day",
-      "motif": "cityParade",
-      "gradient": [
-        "#101e37",
-        "#492f42",
-        "#151516"
-      ],
-      "accent": "#6ea0d8",
-      "secondary": "#da575c",
-      "holidayFamily": "republic-day",
-      "popularityTier": "common",
-      "scopeTier": "national",
-      "tags": [
-        "civic",
-        "celebration",
-        "procession"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "TR",
-        "countryName": "Türkiye",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-10-30": {
       "title": "St. Saturninus",
       "motif": "wovenPattern",
@@ -1543,6 +1515,35 @@
         "subdivisions": [
           "RU"
         ]
+      }
+    },
+    "2026-12-21": {
+      "title": "São Tomé Day",
+      "motif": "sunRibbons",
+      "gradient": [
+        "#1b1a29",
+        "#564539",
+        "#111618"
+      ],
+      "accent": "#c8ab5b",
+      "secondary": "#70b3db",
+      "holidayFamily": "national-civic-day",
+      "popularityTier": "niche",
+      "scopeTier": "national",
+      "tags": [
+        "culture",
+        "civic",
+        "celebration",
+        "sun"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "ST",
+        "countryName": "São Tomé and Príncipe",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
       }
     }
   }
