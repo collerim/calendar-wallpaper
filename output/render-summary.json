@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-14T06:11:58.702Z",
-  "baseDate": "2026-12-14",
-  "ensuredThrough": "2026-12-21",
+  "generatedAt": "2026-12-15T12:31:21.048Z",
+  "baseDate": "2026-12-15",
+  "ensuredThrough": "2026-12-22",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-14",
-      "output": "output/2026/2026.12/2026.12.14.png",
-      "selectedTheme": "十二月星台",
-      "selectedMotif": "cosmicObservatory",
-      "selectedScoreBreakdown": {
-        "basePriority": 29,
-        "popularity": 0,
-        "jitter": 5.436,
-        "motifPenalty": 0,
-        "culturalPenalty": 0,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": -7.564
-      },
-      "discardedCount": 11
-    },
-    {
       "date": "2026-12-15",
       "output": "output/2026/2026.12/2026.12.15.png",
       "selectedTheme": "十二月夜潮",
@@ -271,6 +254,23 @@
         "finalScore": -6.981
       },
       "discardedCount": 2
+    },
+    {
+      "date": "2026-12-22",
+      "output": "output/2026/2026.12/2026.12.22.png",
+      "selectedTheme": "Unity Day",
+      "selectedMotif": "cityParade",
+      "selectedScoreBreakdown": {
+        "basePriority": 65,
+        "popularity": 26,
+        "jitter": 2.123,
+        "motifPenalty": 24,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -14.877
+      },
+      "discardedCount": 0
     }
   ],
   "skipped": []

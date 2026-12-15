@@ -1,39 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-14T06:11:58.700Z",
+  "updatedAt": "2026-12-15T12:31:21.047Z",
   "days": {
-    "2026-10-30": {
-      "title": "St. Saturninus",
-      "motif": "wovenPattern",
-      "gradient": [
-        "#142525",
-        "#4f3739",
-        "#141515"
-      ],
-      "accent": "#6ab071",
-      "secondary": "#d75555",
-      "holidayFamily": "municipal-local",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "culture",
-        "civic",
-        "botanical"
-      ],
-      "source": {
-        "provider": "OpenHolidays",
-        "countryCode": "IT",
-        "countryName": "Italy",
-        "typeLabels": [
-          "公众节日",
-          "地方性"
-        ],
-        "nationwide": false,
-        "subdivisions": [
-          "SA-CA"
-        ]
-      }
-    },
     "2026-10-31": {
       "title": "Halloween",
       "motif": "pumpkin",
@@ -1540,6 +1508,34 @@
         "provider": "Nager.Date",
         "countryCode": "ST",
         "countryName": "São Tomé and Príncipe",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-22": {
+      "title": "Unity Day",
+      "motif": "cityParade",
+      "gradient": [
+        "#172132",
+        "#4e313f",
+        "#141419"
+      ],
+      "accent": "#74a3d4",
+      "secondary": "#d95560",
+      "holidayFamily": "unity-day",
+      "popularityTier": "common",
+      "scopeTier": "national",
+      "tags": [
+        "civic",
+        "celebration",
+        "procession"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "ZW",
+        "countryName": "Zimbabwe",
         "typeLabels": [
           "公众节日"
         ],
