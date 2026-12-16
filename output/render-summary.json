@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-15T12:31:21.048Z",
-  "baseDate": "2026-12-15",
-  "ensuredThrough": "2026-12-22",
+  "generatedAt": "2026-12-16T07:41:41.052Z",
+  "baseDate": "2026-12-16",
+  "ensuredThrough": "2026-12-23",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-15",
-      "output": "output/2026/2026.12/2026.12.15.png",
-      "selectedTheme": "十二月夜潮",
-      "selectedMotif": "moonOrbit",
-      "selectedScoreBreakdown": {
-        "basePriority": 29.75,
-        "popularity": 0,
-        "jitter": 5.262,
-        "motifPenalty": 0,
-        "culturalPenalty": 0,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": -6.988
-      },
-      "discardedCount": 11
-    },
-    {
       "date": "2026-12-16",
       "output": "output/2026/2026.12/2026.12.16.png",
       "selectedTheme": "Independence Day",
@@ -271,6 +254,23 @@
         "finalScore": -14.877
       },
       "discardedCount": 0
+    },
+    {
+      "date": "2026-12-23",
+      "output": "output/2026/2026.12/2026.12.23.png",
+      "selectedTheme": "十二月光格",
+      "selectedMotif": "stainedGlass",
+      "selectedScoreBreakdown": {
+        "basePriority": 30,
+        "popularity": 0,
+        "jitter": 5.192,
+        "motifPenalty": 0,
+        "culturalPenalty": 0,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": -6.808
+      },
+      "discardedCount": 11
     }
   ],
   "skipped": []

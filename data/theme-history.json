@@ -1,39 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-15T12:31:21.047Z",
+  "updatedAt": "2026-12-16T07:41:41.051Z",
   "days": {
-    "2026-10-31": {
-      "title": "Halloween",
-      "motif": "pumpkin",
-      "gradient": [
-        "#18161e",
-        "#553415",
-        "#141215"
-      ],
-      "accent": "#db812b",
-      "secondary": "#875fb9",
-      "holidayFamily": "international-observance",
-      "popularityTier": "major",
-      "scopeTier": "international",
-      "tags": [
-        "night",
-        "autumn",
-        "playful",
-        "sky",
-        "light",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Fixed Holidays",
-        "countryCode": "INTL",
-        "countryName": "International",
-        "typeLabels": [
-          "国际日"
-        ],
-        "nationwide": true,
-        "subdivisions": []
-      }
-    },
     "2026-11-01": {
       "title": "All Saints Day",
       "motif": "stainedGlass",
@@ -1541,6 +1509,30 @@
         ],
         "subdivisions": []
       }
+    },
+    "2026-12-23": {
+      "title": "十二月光格",
+      "motif": "stainedGlass",
+      "gradient": [
+        "#1f1a2c",
+        "#37395b",
+        "#141215"
+      ],
+      "accent": "#8f9fce",
+      "secondary": "#bda664",
+      "holidayFamily": "seasonal-fallback",
+      "popularityTier": "niche",
+      "scopeTier": "unknown",
+      "tags": [
+        "religious",
+        "heritage",
+        "light",
+        "winter",
+        "sky",
+        "seasonal",
+        "month-mood"
+      ],
+      "source": null
     }
   }
 }
