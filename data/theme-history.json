@@ -1,40 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T07:41:41.051Z",
+  "updatedAt": "2026-12-16T23:09:28.290Z",
   "days": {
-    "2026-11-01": {
-      "title": "All Saints Day",
-      "motif": "stainedGlass",
-      "gradient": [
-        "#151c39",
-        "#392f4d",
-        "#4d2733"
-      ],
-      "accent": "#6599e7",
-      "secondary": "#dc565d",
-      "holidayFamily": "saint-day",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "religious",
-        "heritage",
-        "light",
-        "memorial",
-        "celebration",
-        "civic"
-      ],
-      "source": {
-        "provider": "OpenHolidays",
-        "countryCode": "FR",
-        "countryName": "France",
-        "typeLabels": [
-          "公众节日",
-          "全国性"
-        ],
-        "nationwide": true,
-        "subdivisions": []
-      }
-    },
     "2026-11-02": {
       "title": "Dia de Muertos",
       "motif": "marigold",
@@ -1533,6 +1500,35 @@
         "month-mood"
       ],
       "source": null
+    },
+    "2026-12-24": {
+      "title": "Christmas Eve",
+      "motif": "snow",
+      "gradient": [
+        "#121a2c",
+        "#3a4c3d",
+        "#111517"
+      ],
+      "accent": "#c6b16d",
+      "secondary": "#c65145",
+      "holidayFamily": "christmas",
+      "popularityTier": "major",
+      "scopeTier": "international",
+      "tags": [
+        "winter",
+        "sky",
+        "light"
+      ],
+      "source": {
+        "provider": "Fixed Holidays",
+        "countryCode": "INTL",
+        "countryName": "International",
+        "typeLabels": [
+          "国际日"
+        ],
+        "nationwide": true,
+        "subdivisions": []
+      }
     }
   }
 }

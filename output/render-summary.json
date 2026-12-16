@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-16T07:41:41.052Z",
-  "baseDate": "2026-12-16",
-  "ensuredThrough": "2026-12-23",
+  "generatedAt": "2026-12-16T23:09:28.292Z",
+  "baseDate": "2026-12-17",
+  "ensuredThrough": "2026-12-24",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-16",
-      "output": "output/2026/2026.12/2026.12.16.png",
-      "selectedTheme": "Independence Day",
-      "selectedMotif": "cityParade",
-      "selectedScoreBreakdown": {
-        "basePriority": 69,
-        "popularity": 26,
-        "jitter": 2.996,
-        "motifPenalty": 5,
-        "culturalPenalty": 19,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": 31.996
-      },
-      "discardedCount": 3
-    },
-    {
       "date": "2026-12-17",
       "output": "output/2026/2026.12/2026.12.17.png",
       "selectedTheme": "Bhutan National Day",
@@ -271,6 +254,23 @@
         "finalScore": -6.808
       },
       "discardedCount": 11
+    },
+    {
+      "date": "2026-12-24",
+      "output": "output/2026/2026.12/2026.12.24.png",
+      "selectedTheme": "Christmas Eve",
+      "selectedMotif": "snow",
+      "selectedScoreBreakdown": {
+        "basePriority": 78,
+        "popularity": 26,
+        "jitter": 4.956,
+        "motifPenalty": 0,
+        "culturalPenalty": 0,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 66.956
+      },
+      "discardedCount": 8
     }
   ],
   "skipped": []
