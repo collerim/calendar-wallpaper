@@ -1,38 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-16T23:09:28.290Z",
+  "updatedAt": "2026-12-17T20:25:11.838Z",
   "days": {
-    "2026-11-02": {
-      "title": "Dia de Muertos",
-      "motif": "marigold",
-      "gradient": [
-        "#15231d",
-        "#503634",
-        "#111717"
-      ],
-      "accent": "#6bae6b",
-      "secondary": "#d6565f",
-      "holidayFamily": "remembrance",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "botanical",
-        "memorial",
-        "celebration",
-        "remembrance",
-        "civic"
-      ],
-      "source": {
-        "provider": "Fixed Holidays",
-        "countryCode": "MX",
-        "countryName": "Mexico",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "nationwide": true,
-        "subdivisions": []
-      }
-    },
     "2026-11-03": {
       "title": "Independence Day",
       "motif": "cityParade",
@@ -1527,6 +1496,38 @@
           "国际日"
         ],
         "nationwide": true,
+        "subdivisions": []
+      }
+    },
+    "2026-12-25": {
+      "title": "Christmas Day",
+      "motif": "lotusMandala",
+      "gradient": [
+        "#131b2e",
+        "#3b4c3e",
+        "#111618"
+      ],
+      "accent": "#c7b26e",
+      "secondary": "#c65246",
+      "holidayFamily": "saint-day",
+      "popularityTier": "iconic",
+      "scopeTier": "national",
+      "tags": [
+        "religious",
+        "heritage",
+        "light",
+        "winter",
+        "celebration",
+        "botanical",
+        "culture"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "SH",
+        "countryName": "Saint Helena, Ascension and Tristan da Cunha",
+        "typeLabels": [
+          "公众节日"
+        ],
         "subdivisions": []
       }
     }
