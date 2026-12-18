@@ -1,35 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-17T20:25:11.838Z",
+  "updatedAt": "2026-12-18T20:26:16.454Z",
   "days": {
-    "2026-11-03": {
-      "title": "Independence Day",
-      "motif": "cityParade",
-      "gradient": [
-        "#161e37",
-        "#4d2f42",
-        "#131419"
-      ],
-      "accent": "#73a0d8",
-      "secondary": "#d85561",
-      "holidayFamily": "independence-day",
-      "popularityTier": "common",
-      "scopeTier": "national",
-      "tags": [
-        "civic",
-        "celebration",
-        "procession"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "DM",
-        "countryName": "Dominica",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-04": {
       "title": "Constitution Day",
       "motif": "maritimeFlags",
@@ -1528,6 +1500,37 @@
         "typeLabels": [
           "公众节日"
         ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-26": {
+      "title": "New Year's Eve",
+      "motif": "fireworks",
+      "gradient": [
+        "#1b1e2c",
+        "#544053",
+        "#141419"
+      ],
+      "accent": "#c8b368",
+      "secondary": "#74abd9",
+      "holidayFamily": "new-year",
+      "popularityTier": "major",
+      "scopeTier": "national",
+      "tags": [
+        "sky",
+        "celebration",
+        "light",
+        "fireworks"
+      ],
+      "source": {
+        "provider": "OpenHolidays",
+        "countryCode": "VA",
+        "countryName": "Vatican City",
+        "typeLabels": [
+          "公众节日",
+          "全国性"
+        ],
+        "nationwide": true,
         "subdivisions": []
       }
     }
