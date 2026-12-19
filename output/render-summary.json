@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-18T20:26:16.455Z",
-  "baseDate": "2026-12-19",
-  "ensuredThrough": "2026-12-26",
+  "generatedAt": "2026-12-19T19:37:53.959Z",
+  "baseDate": "2026-12-20",
+  "ensuredThrough": "2026-12-27",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-19",
-      "output": "output/2026/2026.12/2026.12.19.png",
-      "selectedTheme": "十二月杯影",
-      "selectedMotif": "teaSteam",
-      "selectedScoreBreakdown": {
-        "basePriority": 29.75,
-        "popularity": 0,
-        "jitter": 5.158,
-        "motifPenalty": 0,
-        "culturalPenalty": 0,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": -7.092
-      },
-      "discardedCount": 11
-    },
-    {
       "date": "2026-12-20",
       "output": "output/2026/2026.12/2026.12.20.png",
       "selectedTheme": "Abolition of slavery",
@@ -271,6 +254,23 @@
         "finalScore": 42.347
       },
       "discardedCount": 7
+    },
+    {
+      "date": "2026-12-27",
+      "output": "output/2026/2026.12/2026.12.27.png",
+      "selectedTheme": "Christmas Holiday",
+      "selectedMotif": "cosmicObservatory",
+      "selectedScoreBreakdown": {
+        "basePriority": 73,
+        "popularity": 34,
+        "jitter": 1.805,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 14,
+        "colorPenalty": 42,
+        "finalScore": 10.805
+      },
+      "discardedCount": 1
     }
   ],
   "skipped": []
