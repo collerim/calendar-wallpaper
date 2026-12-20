@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-19T19:37:53.959Z",
-  "baseDate": "2026-12-20",
-  "ensuredThrough": "2026-12-27",
+  "generatedAt": "2026-12-20T19:53:13.183Z",
+  "baseDate": "2026-12-21",
+  "ensuredThrough": "2026-12-28",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-20",
-      "output": "output/2026/2026.12/2026.12.20.png",
-      "selectedTheme": "Abolition of slavery",
-      "selectedMotif": "wovenPattern",
-      "selectedScoreBreakdown": {
-        "basePriority": 65,
-        "popularity": 8,
-        "jitter": 4.381,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": -6.619
-      },
-      "discardedCount": 0
-    },
-    {
       "date": "2026-12-21",
       "output": "output/2026/2026.12/2026.12.21.png",
       "selectedTheme": "São Tomé Day",
@@ -271,6 +254,23 @@
         "finalScore": 10.805
       },
       "discardedCount": 1
+    },
+    {
+      "date": "2026-12-28",
+      "output": "output/2026/2026.12/2026.12.28.png",
+      "selectedTheme": "Boxing Day",
+      "selectedMotif": "paperCut",
+      "selectedScoreBreakdown": {
+        "basePriority": 67,
+        "popularity": 14,
+        "jitter": 4.842,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 1.842
+      },
+      "discardedCount": 7
     }
   ],
   "skipped": []

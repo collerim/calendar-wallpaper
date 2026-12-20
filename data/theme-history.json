@@ -1,36 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-19T19:37:53.958Z",
+  "updatedAt": "2026-12-20T19:53:13.183Z",
   "days": {
-    "2026-11-05": {
-      "title": "Thanksgiving Day",
-      "motif": "harvestSheaves",
-      "gradient": [
-        "#241e16",
-        "#66482a",
-        "#121518"
-      ],
-      "accent": "#c89658",
-      "secondary": "#90a56a",
-      "holidayFamily": "environmental-observance",
-      "popularityTier": "major",
-      "scopeTier": "national",
-      "tags": [
-        "botanical",
-        "harvest",
-        "seasonal",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "LR",
-        "countryName": "Liberia",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-06": {
       "title": "Green March",
       "motif": "crescentLantern",
@@ -1535,6 +1506,36 @@
         "provider": "Nager.Date",
         "countryCode": "FK",
         "countryName": "Falkland Islands",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-28": {
+      "title": "Boxing Day",
+      "motif": "paperCut",
+      "gradient": [
+        "#151f31",
+        "#314662",
+        "#131616"
+      ],
+      "accent": "#72a1d3",
+      "secondary": "#d9585d",
+      "holidayFamily": "public-holiday",
+      "popularityTier": "niche",
+      "scopeTier": "national",
+      "tags": [
+        "sky",
+        "celebration",
+        "light",
+        "civic",
+        "culture"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "NZ",
+        "countryName": "New Zealand",
         "typeLabels": [
           "公众节日"
         ],
