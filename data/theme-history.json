@@ -1,35 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-22T21:18:25.877Z",
+  "updatedAt": "2026-12-23T21:13:40.240Z",
   "days": {
-    "2026-11-08": {
-      "title": "Constitution Day",
-      "motif": "cityParade",
-      "gradient": [
-        "#171e37",
-        "#4e2f43",
-        "#151516"
-      ],
-      "accent": "#74a1d9",
-      "secondary": "#da575c",
-      "holidayFamily": "constitution-day",
-      "popularityTier": "common",
-      "scopeTier": "national",
-      "tags": [
-        "civic",
-        "celebration",
-        "procession"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "FM",
-        "countryName": "Micronesia",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-09": {
       "title": "National Independence Day",
       "motif": "marketBanners",
@@ -1535,6 +1507,36 @@
         "typeLabels": [
           "公众节日"
         ],
+        "subdivisions": []
+      }
+    },
+    "2026-12-31": {
+      "title": "New Year's Eve",
+      "motif": "fireworks",
+      "gradient": [
+        "#1b1d2a",
+        "#543f53",
+        "#131317"
+      ],
+      "accent": "#c8b267",
+      "secondary": "#71aad6",
+      "holidayFamily": "new-year",
+      "popularityTier": "major",
+      "scopeTier": "international",
+      "tags": [
+        "sky",
+        "celebration",
+        "light",
+        "fireworks"
+      ],
+      "source": {
+        "provider": "Fixed Holidays",
+        "countryCode": "INTL",
+        "countryName": "International",
+        "typeLabels": [
+          "国际日"
+        ],
+        "nationwide": true,
         "subdivisions": []
       }
     }
