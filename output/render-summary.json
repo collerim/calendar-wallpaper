@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-23T21:13:40.269Z",
-  "baseDate": "2026-12-24",
-  "ensuredThrough": "2026-12-31",
+  "generatedAt": "2026-12-24T21:08:26.894Z",
+  "baseDate": "2026-12-25",
+  "ensuredThrough": "2027-01-01",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-24",
-      "output": "output/2026/2026.12/2026.12.24.png",
-      "selectedTheme": "Christmas Eve",
-      "selectedMotif": "snow",
-      "selectedScoreBreakdown": {
-        "basePriority": 78,
-        "popularity": 26,
-        "jitter": 4.956,
-        "motifPenalty": 0,
-        "culturalPenalty": 0,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": 66.956
-      },
-      "discardedCount": 8
-    },
-    {
       "date": "2026-12-25",
       "output": "output/2026/2026.12/2026.12.25.png",
       "selectedTheme": "Christmas Day",
@@ -269,6 +252,23 @@
         "holidayFamilyPenalty": 6,
         "colorPenalty": 42,
         "finalScore": 13.482
+      },
+      "discardedCount": 8
+    },
+    {
+      "date": "2027-01-01",
+      "output": "output/2027/2027.01/2027.01.01.png",
+      "selectedTheme": "New Year's Day",
+      "selectedMotif": "stainedGlass",
+      "selectedScoreBreakdown": {
+        "basePriority": 73,
+        "popularity": 36,
+        "jitter": 5.275,
+        "motifPenalty": 0,
+        "culturalPenalty": 42,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 30.275
       },
       "discardedCount": 8
     }

@@ -1,37 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-23T21:13:40.240Z",
+  "updatedAt": "2026-12-24T21:08:26.892Z",
   "days": {
-    "2026-11-09": {
-      "title": "National Independence Day",
-      "motif": "marketBanners",
-      "gradient": [
-        "#171e37",
-        "#4e2f43",
-        "#121617"
-      ],
-      "accent": "#74a1d9",
-      "secondary": "#d7585d",
-      "holidayFamily": "independence-day",
-      "popularityTier": "common",
-      "scopeTier": "national",
-      "tags": [
-        "civic",
-        "celebration",
-        "procession",
-        "market",
-        "folk"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "KH",
-        "countryName": "Cambodia",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-10": {
       "title": "World Science Day for Peace and Development",
       "motif": "cosmicObservatory",
@@ -1537,6 +1507,36 @@
           "国际日"
         ],
         "nationwide": true,
+        "subdivisions": []
+      }
+    },
+    "2027-01-01": {
+      "title": "New Year's Day",
+      "motif": "stainedGlass",
+      "gradient": [
+        "#141d2e",
+        "#503f55",
+        "#11161a"
+      ],
+      "accent": "#c2b26a",
+      "secondary": "#70aeda",
+      "holidayFamily": "saint-day",
+      "popularityTier": "iconic",
+      "scopeTier": "national",
+      "tags": [
+        "religious",
+        "heritage",
+        "light",
+        "celebration",
+        "fireworks"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "SH",
+        "countryName": "Saint Helena, Ascension and Tristan da Cunha",
+        "typeLabels": [
+          "公众节日"
+        ],
         "subdivisions": []
       }
     }
