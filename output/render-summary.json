@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-24T21:08:26.894Z",
-  "baseDate": "2026-12-25",
-  "ensuredThrough": "2027-01-01",
+  "generatedAt": "2026-12-25T21:12:11.544Z",
+  "baseDate": "2026-12-26",
+  "ensuredThrough": "2027-01-02",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-25",
-      "output": "output/2026/2026.12/2026.12.25.png",
-      "selectedTheme": "Christmas Day",
-      "selectedMotif": "lotusMandala",
-      "selectedScoreBreakdown": {
-        "basePriority": 73,
-        "popularity": 36,
-        "jitter": 1.967,
-        "motifPenalty": 0,
-        "culturalPenalty": 32,
-        "holidayFamilyPenalty": 0,
-        "colorPenalty": 42,
-        "finalScore": 36.967
-      },
-      "discardedCount": 8
-    },
-    {
       "date": "2026-12-26",
       "output": "output/2026/2026.12/2026.12.26.png",
       "selectedTheme": "New Year's Eve",
@@ -271,6 +254,23 @@
         "finalScore": 30.275
       },
       "discardedCount": 8
+    },
+    {
+      "date": "2027-01-02",
+      "output": "output/2027/2027.01/2027.01.02.png",
+      "selectedTheme": "Victory of Fidel Castro",
+      "selectedMotif": "laurelTorch",
+      "selectedScoreBreakdown": {
+        "basePriority": 61,
+        "popularity": 14,
+        "jitter": 4.679,
+        "motifPenalty": 0,
+        "culturalPenalty": 15,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 22.679
+      },
+      "discardedCount": 7
     }
   ],
   "skipped": []

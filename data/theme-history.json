@@ -1,39 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-24T21:08:26.892Z",
+  "updatedAt": "2026-12-25T21:12:11.543Z",
   "days": {
-    "2026-11-10": {
-      "title": "World Science Day for Peace and Development",
-      "motif": "cosmicObservatory",
-      "gradient": [
-        "#1e192e",
-        "#49365f",
-        "#141616"
-      ],
-      "accent": "#ac84c8",
-      "secondary": "#73b2d6",
-      "holidayFamily": "peace-observance",
-      "popularityTier": "observance",
-      "scopeTier": "international",
-      "tags": [
-        "science",
-        "sky",
-        "light",
-        "celebration",
-        "remembrance",
-        "culture",
-        "international"
-      ],
-      "source": {
-        "provider": "Curated Cultural Observances",
-        "countryCode": "INTL",
-        "countryName": "International",
-        "typeLabels": [
-          "文化日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-11": {
       "title": "Remembrance Day",
       "motif": "doveGarland",
@@ -1534,6 +1502,34 @@
         "provider": "Nager.Date",
         "countryCode": "SH",
         "countryName": "Saint Helena, Ascension and Tristan da Cunha",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2027-01-02": {
+      "title": "Victory of Fidel Castro",
+      "motif": "laurelTorch",
+      "gradient": [
+        "#191514",
+        "#5d392e",
+        "#161313"
+      ],
+      "accent": "#c8a953",
+      "secondary": "#cb5043",
+      "holidayFamily": "remembrance",
+      "popularityTier": "niche",
+      "scopeTier": "national",
+      "tags": [
+        "civic",
+        "remembrance",
+        "light"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "CU",
+        "countryName": "Cuba",
         "typeLabels": [
           "公众节日"
         ],
