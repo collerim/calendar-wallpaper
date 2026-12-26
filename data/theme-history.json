@@ -1,38 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-25T21:12:11.543Z",
+  "updatedAt": "2026-12-26T20:00:59.229Z",
   "days": {
-    "2026-11-11": {
-      "title": "Remembrance Day",
-      "motif": "doveGarland",
-      "gradient": [
-        "#1f191e",
-        "#682b34",
-        "#121418"
-      ],
-      "accent": "#da565e",
-      "secondary": "#e0e2e7",
-      "holidayFamily": "remembrance",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "remembrance",
-        "light",
-        "civic",
-        "memorial",
-        "celebration",
-        "botanical"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "CA",
-        "countryName": "Canada",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-12": {
       "title": "Maore Day",
       "motif": "wovenPattern",
@@ -1530,6 +1499,36 @@
         "provider": "Nager.Date",
         "countryCode": "CU",
         "countryName": "Cuba",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2027-01-03": {
+      "title": "New Year holiday",
+      "motif": "lotusMandala",
+      "gradient": [
+        "#1b1925",
+        "#554158",
+        "#151515"
+      ],
+      "accent": "#c6aad3",
+      "secondary": "#82bdaa",
+      "holidayFamily": "new-year",
+      "popularityTier": "major",
+      "scopeTier": "national",
+      "tags": [
+        "religious",
+        "botanical",
+        "culture",
+        "heritage",
+        "celebration"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "RU",
+        "countryName": "Russia",
         "typeLabels": [
           "公众节日"
         ],
