@@ -1,35 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-26T20:00:59.229Z",
+  "updatedAt": "2026-12-27T20:32:04.715Z",
   "days": {
-    "2026-11-12": {
-      "title": "Maore Day",
-      "motif": "wovenPattern",
-      "gradient": [
-        "#1b1a29",
-        "#564539",
-        "#141519"
-      ],
-      "accent": "#c8ab5b",
-      "secondary": "#73b1dc",
-      "holidayFamily": "national-civic-day",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "culture",
-        "civic",
-        "celebration"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "KM",
-        "countryName": "Comoros",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-13": {
       "title": "World Kindness Day",
       "motif": "petals",
@@ -1531,6 +1503,36 @@
         "countryName": "Russia",
         "typeLabels": [
           "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2027-01-04": {
+      "title": "World Braille Day",
+      "motif": "starfield",
+      "gradient": [
+        "#191a2a",
+        "#3f4652",
+        "#101419"
+      ],
+      "accent": "#cbb16b",
+      "secondary": "#70b0db",
+      "holidayFamily": "culture-observance",
+      "popularityTier": "observance",
+      "scopeTier": "international",
+      "tags": [
+        "sky",
+        "light",
+        "celebration",
+        "culture",
+        "international"
+      ],
+      "source": {
+        "provider": "Curated Cultural Observances",
+        "countryCode": "INTL",
+        "countryName": "International",
+        "typeLabels": [
+          "文化日"
         ],
         "subdivisions": []
       }

@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-26T20:00:59.234Z",
-  "baseDate": "2026-12-27",
-  "ensuredThrough": "2027-01-03",
+  "generatedAt": "2026-12-27T20:32:04.717Z",
+  "baseDate": "2026-12-28",
+  "ensuredThrough": "2027-01-04",
   "today": "output/today.png",
   "devices": [
     {
@@ -137,23 +137,6 @@
   ],
   "generated": [
     {
-      "date": "2026-12-27",
-      "output": "output/2026/2026.12/2026.12.27.png",
-      "selectedTheme": "Christmas Holiday",
-      "selectedMotif": "cosmicObservatory",
-      "selectedScoreBreakdown": {
-        "basePriority": 73,
-        "popularity": 34,
-        "jitter": 1.805,
-        "motifPenalty": 0,
-        "culturalPenalty": 42,
-        "holidayFamilyPenalty": 14,
-        "colorPenalty": 42,
-        "finalScore": 10.805
-      },
-      "discardedCount": 1
-    },
-    {
       "date": "2026-12-28",
       "output": "output/2026/2026.12/2026.12.28.png",
       "selectedTheme": "Boxing Day",
@@ -271,6 +254,23 @@
         "finalScore": 15.835
       },
       "discardedCount": 1
+    },
+    {
+      "date": "2027-01-04",
+      "output": "output/2027/2027.01/2027.01.04.png",
+      "selectedTheme": "World Braille Day",
+      "selectedMotif": "starfield",
+      "selectedScoreBreakdown": {
+        "basePriority": 66,
+        "popularity": 14,
+        "jitter": 4.22,
+        "motifPenalty": 0,
+        "culturalPenalty": 37,
+        "holidayFamilyPenalty": 0,
+        "colorPenalty": 42,
+        "finalScore": 5.22
+      },
+      "discardedCount": 5
     }
   ],
   "skipped": []
