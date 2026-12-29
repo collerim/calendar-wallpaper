@@ -1,38 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-27T20:32:04.715Z",
+  "updatedAt": "2026-12-29T00:32:09.263Z",
   "days": {
-    "2026-11-13": {
-      "title": "World Kindness Day",
-      "motif": "petals",
-      "gradient": [
-        "#271823",
-        "#6b3547",
-        "#151315"
-      ],
-      "accent": "#d77288",
-      "secondary": "#cca965",
-      "holidayFamily": "culture-observance",
-      "popularityTier": "observance",
-      "scopeTier": "international",
-      "tags": [
-        "botanical",
-        "memorial",
-        "celebration",
-        "culture",
-        "international",
-        "light"
-      ],
-      "source": {
-        "provider": "Curated Cultural Observances",
-        "countryCode": "INTL",
-        "countryName": "International",
-        "typeLabels": [
-          "文化日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-14": {
       "title": "十一月山色",
       "motif": "aurora",
@@ -1533,6 +1502,35 @@
         "countryName": "International",
         "typeLabels": [
           "文化日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2027-01-05": {
+      "title": "Christmas Day",
+      "motif": "fireworks",
+      "gradient": [
+        "#121c2e",
+        "#394d3e",
+        "#111516"
+      ],
+      "accent": "#c5b36e",
+      "secondary": "#c55044",
+      "holidayFamily": "christmas",
+      "popularityTier": "iconic",
+      "scopeTier": "national",
+      "tags": [
+        "sky",
+        "celebration",
+        "light",
+        "winter"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "AM",
+        "countryName": "Armenia",
+        "typeLabels": [
+          "公众节日"
         ],
         "subdivisions": []
       }
