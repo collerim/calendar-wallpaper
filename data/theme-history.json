@@ -1,36 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-29T22:04:38.217Z",
+  "updatedAt": "2026-12-30T23:54:33.481Z",
   "days": {
-    "2026-11-15": {
-      "title": "Republic Proclamation Day",
-      "motif": "cityParade",
-      "gradient": [
-        "#132a22",
-        "#476334",
-        "#14161a"
-      ],
-      "accent": "#6fbc83",
-      "secondary": "#ccb36d",
-      "holidayFamily": "national-civic-day",
-      "popularityTier": "niche",
-      "scopeTier": "national",
-      "tags": [
-        "civic",
-        "celebration",
-        "procession",
-        "sun"
-      ],
-      "source": {
-        "provider": "Nager.Date",
-        "countryCode": "BR",
-        "countryName": "Brazil",
-        "typeLabels": [
-          "公众节日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-16": {
       "title": "International Day for Tolerance",
       "motif": "candle",
@@ -1536,6 +1507,34 @@
         "provider": "Nager.Date",
         "countryCode": "ES",
         "countryName": "Spain",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2027-01-07": {
+      "title": "Constitution Day",
+      "motif": "cityParade",
+      "gradient": [
+        "#112033",
+        "#493141",
+        "#161518"
+      ],
+      "accent": "#6ea2d5",
+      "secondary": "#dc565e",
+      "holidayFamily": "constitution-day",
+      "popularityTier": "common",
+      "scopeTier": "national",
+      "tags": [
+        "civic",
+        "celebration",
+        "procession"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "GH",
+        "countryName": "Ghana",
         "typeLabels": [
           "公众节日"
         ],
