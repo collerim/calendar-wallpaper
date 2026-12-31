@@ -1,39 +1,7 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-30T23:54:33.481Z",
+  "updatedAt": "2026-12-31T21:47:42.778Z",
   "days": {
-    "2026-11-16": {
-      "title": "International Day for Tolerance",
-      "motif": "candle",
-      "gradient": [
-        "#131b2e",
-        "#453c50",
-        "#111318"
-      ],
-      "accent": "#dcba5c",
-      "secondary": "#dfdfca",
-      "holidayFamily": "rights-observance",
-      "popularityTier": "common",
-      "scopeTier": "international",
-      "tags": [
-        "memorial",
-        "light",
-        "winter",
-        "civic",
-        "celebration",
-        "culture",
-        "international"
-      ],
-      "source": {
-        "provider": "Curated Cultural Observances",
-        "countryCode": "INTL",
-        "countryName": "International",
-        "typeLabels": [
-          "文化日"
-        ],
-        "subdivisions": []
-      }
-    },
     "2026-11-17": {
       "title": "Struggle for Freedom and Democracy Day",
       "motif": "oliveBranches",
@@ -1535,6 +1503,38 @@
         "provider": "Nager.Date",
         "countryCode": "GH",
         "countryName": "Ghana",
+        "typeLabels": [
+          "公众节日"
+        ],
+        "subdivisions": []
+      }
+    },
+    "2027-01-08": {
+      "title": "Christmas Day (Orthodox)",
+      "motif": "doveGarland",
+      "gradient": [
+        "#151824",
+        "#3c4a37",
+        "#141418"
+      ],
+      "accent": "#c8af66",
+      "secondary": "#ca4f45",
+      "holidayFamily": "christmas",
+      "popularityTier": "iconic",
+      "scopeTier": "national",
+      "tags": [
+        "religious",
+        "heritage",
+        "light",
+        "winter",
+        "celebration",
+        "remembrance",
+        "civic"
+      ],
+      "source": {
+        "provider": "Nager.Date",
+        "countryCode": "MD",
+        "countryName": "Moldova",
         "typeLabels": [
           "公众节日"
         ],
